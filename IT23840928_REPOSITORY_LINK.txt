@@ -1,0 +1,16 @@
+GitHub Repository Link - IT23840928
+=====================================
+
+Please replace the URL below with your public GitHub repository link:
+
+Repository URL: https://github.com/deshan72/IT23840928_ITPM_assignement-1-.git
+
+IMPORTANT: Ensure the repository is PUBLIC and accessible during marking.
+Repositories that cannot be accessed will not be evaluated.
+
+Guidelines:
+- Repository must be on GitHub (or similar public Git hosting)
+- Must contain all source code and configuration files
+- Must include this README.md file
+- Must include all test automation scripts
+- Must be publicly accessible without authentication
